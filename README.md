@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE.txt)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-**SOMA Edge** (`SOMA_edge/`) is a modular, resource-adaptive AGI prototype modeled after the bio-inspired architecture of [Nezha-AGI](Nezha.py). It preserves Active Inference, a Spiking Neural Network (SNN) subconscious, neuro-endocrine modulation, Global Workspace arbitration, hybrid episodic/graph memory, and sleep consolidation—while automatically scaling across **workstations, 4–8 GB VRAM laptops, and CPU-only edge devices like the Raspberry Pi 5**.
+**SOMA Edge** (`SOMA_edge/`) is a modular, resource-adaptive AGI prototype modeled after the bio-inspired architecture of the brain. It preserves Active Inference, a Spiking Neural Network (SNN) subconscious, neuro-endocrine modulation, Global Workspace arbitration, hybrid episodic/graph memory, and sleep consolidation—while automatically scaling across **workstations, 4–8 GB VRAM laptops, and CPU-only edge devices like the Raspberry Pi 5**.
 
 ---
 
