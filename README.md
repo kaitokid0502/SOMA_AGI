@@ -89,4 +89,4 @@ python -m unittest discover -s tests -v
 ## License & Attribution
 
 Licensed under the **Apache License 2.0** — see [LICENSE.txt](LICENSE.txt).  
-Modeled after [Nezha-AGI](Nezha.py) (`Copyright 2025 Yanwei Liu`).
+
