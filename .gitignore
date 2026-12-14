@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+venv312/
+.venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# SOMA / Nezha runtime data & model weights
+SOMA_edge_data/
+nezha_evolution_system/
+master_model/
+moe_construction_site/
+*.pt
+*.pth
+*.gguf
+*.db
+*.db-journal
+
+# Secrets & environment files
+.env
+*_secrets.json
+nezha_secrets.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

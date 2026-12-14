@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soma-edge"
+version = "0.1.0"
+description = "Hardware-adaptive autopoietic AGI prototype with Active Inference, SNN cortex, and pluggable edge/GPU backends."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.24.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.1.0",
+    "transformers>=4.45.0",
+    "bitsandbytes>=0.43.0",
+    "accelerate>=0.34.0",
+    "peft>=0.12.0",
+    "sentence-transformers>=3.0.0",
+]
+edge = [
+    "llama-cpp-python>=0.2.90",
+    "sentence-transformers>=3.0.0",
+]
+graph = [
+    "kuzu>=0.7.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["SOMA_edge*"]
